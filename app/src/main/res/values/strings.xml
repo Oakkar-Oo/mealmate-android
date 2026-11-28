@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Meal Mate</string>
+    <string name="my_recipes">My Recipes</string>
+    <string name="shopping_list">Shopping List</string>
+    <string name="my_items">My Items</string>
+    <string name="search">Search</string>
+    <string-array name="ingredient_units">
+        <item>g</item>
+        <item>kg</item>
+        <item>lb</item>
+        <item>oz</item>
+        <item>cups</item>
+        <item>tbsp</item>
+        <item>tsp</item>
+        <item>whole</item>
+        <item>pieces</item>
+    </string-array>
+</resources>

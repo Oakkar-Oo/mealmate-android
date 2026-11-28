@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Plate -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M32,8a24,24 0 1,0 0,48a24,24 0 1,0 0,-48z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,12a20,20 0 1,1 0,40a20,20 0 1,1 0,-40z"/>
+    <!-- Fork -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M20,26v16a2,2 0 1,0 4,0V26a2,2 0 1,0 -4,0z"/>
+    <!-- Knife -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M44,26c0,0 0,10 0,16a2,2 0 1,0 4,0c0,-6 0,-16 0,-16a2,2 0 1,0 -4,0z"/>
+</vector> 

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="active_green">#228B22</color>
+    <color name="primary_green">#388E3C</color> <!-- Primary/Active Green -->
+    <color name="accent_green">#66BB6A</color> <!-- Accent Green for highlights, placeholders, input borders -->
+    <color name="neutral_text">#22272A</color> <!-- Neutral text and top bar background -->
+    <color name="top_bar_bg">#22272A</color> <!-- Top app bar background -->
+    <color name="dark_neutral">#212121</color> <!-- Dark neutral for text, top bar, icons -->
+    <color name="light_neutral">#FFFFFF</color> <!-- Light neutral for backgrounds -->
+    <color name="separator_gray">#E0E0E0</color> <!-- Separator line, subtle borders -->
+    <color name="error_red">#E53935</color> <!-- Error/remove icon -->
+    <color name="input_border">#BDBDBD</color> <!-- Default input border -->
+    <color name="input_active">#66BB6A</color> <!-- Active input border/accent -->
+    <color name="inactive_bottom_bar">#F5F5F5</color>
+</resources>

@@ -1,0 +1,8 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">
+    <item>
+        <layer-list>
+            <item android:drawable="@drawable/fab_bg"/>
+        </layer-list>
+    </item>
+</ripple> 
